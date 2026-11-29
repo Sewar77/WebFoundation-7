@@ -1,0 +1,30 @@
+.container {
+  margin: 10px;
+  padding: 10px;
+  /* display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 3px;
+  justify-content: center; */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 3px;
+  align-content: center;
+  justify-content: center;
+  justify-items: stretch;
+}
+
+.container div {
+  padding: 10px;
+  border: 1px solid black;
+  /* width: 30%; */
+}
+
+/* 
+design responsive: 
+1- flex
+2- grid
+3- %
+4- midea query 
+*/
